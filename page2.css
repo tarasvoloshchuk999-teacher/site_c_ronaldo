@@ -1,0 +1,76 @@
+body{
+    font-family: Arial, sans-serif;
+margin=0;
+    padding=0;
+background-color:#f4f4f4;
+color: #333:
+}
+header{
+    background-color: #333;
+color: #fff;
+padding: 10px 0;
+text-align: center;
+}
+.first_team{
+    text-align: center;
+    padding: 20px;
+    background-color:#fff;
+    margin:20px;
+    border-radius:8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1)
+}
+.first_team img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px; 
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+.first_team h2{
+    color: #555;
+}
+.second_team{
+    padding: 20px;
+    background-color:#fff;
+    margin:20px;
+    border-radius:8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1)
+}
+.second_team img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+.second_team h2{
+    color: #555;
+}
+.third_team{
+    padding: 20px;
+    background-color:#fff;
+    margin:20px;
+    border-radius:8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1)
+}
+.third_team.img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+.third_team h2{
+    color: #555;
+}
+.fourth_team{
+    padding: 20px;
+    background-color:#fff;
+    margin:20px;
+    border-radius:8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1)
+}
+.fourth_team.img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+.fourth_team h2{
+    color: #555;
+}
